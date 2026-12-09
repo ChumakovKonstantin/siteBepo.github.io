@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Константин Чумаков — Full-stack разработчик</title>
+    <meta name="description" content="Full-stack разработчик. 3D-анимации, интерактивный UX, CRM, E-commerce.">
+
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Прелоадер -->
+    <div class="preloader">
+        <div class="preloader__text">Инициализация<span class="dots">...</span></div>
+    </div>
+
+    <!-- 3D фон -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Навигация -->
+    <nav class="nav">
+        <a href="#" class="nav__logo">KC<span>.</span></a>
+        <ul class="nav__links">
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#aichi">AICHI BOOST</a></li>
+            <li><a href="#about">Обо мне</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero__content">
+            <p class="hero__subtitle" data-aos="fade-up">⚡ 3D Interactive Portfolio</p>
+            <h1 class="hero__title">
+                <span class="glitch" data-text="Создаю">Создаю</span><br>
+                <span class="accent">кибер-реальность</span><br>
+                в веб-пространстве
+            </h1>
+            <p class="hero__desc" data-aos="fade-up" data-aos-delay="200">
+                Full-stack разработчик | 3D-анимации | Интерактивный UX
+            </p>
+            <a href="#projects" class="btn btn--primary" data-aos="fade-up" data-aos-delay="400">
+                Смотреть работы ↓
+            </a>
+        </div>
+        <div class="hero__scroll">
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Проекты -->
+    <section class="section" id="projects">
+        <h2 class="section__title" data-aos="fade-up"><span class="accent">//</span> Мои веб-проекты</h2>
+        <p class="section__hint" data-aos="fade-up">Кликни по карточке — откроется сайт</p>
+
+        <div class="projects" id="projects-grid">
+            <!-- Карточки рендерятся из JS -->
+        </div>
+    </section>
+
+    <!-- AICHI BOOST -->
+    <section class="section section--aichi" id="aichi">
+        <h2 class="section__title" data-aos="fade-up">⚡ AICHI BOOST 🚀</h2>
+
+        <div class="aichi" data-aos="fade-up">
+            <div class="aichi__info">
+                <h3>🎮 Что это за зверь?</h3>
+                <p><strong>AICHI BOOST</strong> — мощное десктопное приложение для оптимизации Windows, разработанное на <strong>Python + Eel</strong>.</p>
+                <ul class="aichi__list">
+                    <li>✅ Отключить телеметрию Windows</li>
+                    <li>✅ Очистить временные файлы и кэш</li>
+                    <li>✅ Настроить схему питания</li>
+                    <li>✅ Отключить ненужные службы</li>
+                    <li>✅ Заблокировать доступ к личным данным</li>
+                    <li>✅ Создать точку восстановления</li>
+                </ul>
+            </div>
+
+            <div class="aichi__demo">
+                <div class="aichi__window">
+                    <div class="aichi__bar">
+                        <span></span><span></span><span></span>
+                        <p>AICHI BOOST v1.0.0</p>
+                    </div>
+                    <div class="aichi__body">
+                        <div class="aichi__progress">
+                            <div class="aichi__progress-bar" id="aichi-bar"></div>
+                        </div>
+                        <p class="aichi__status" id="aichi-status">Готов к оптимизации...</p>
+                        <button class="btn btn--small" id="aichi-btn">⚡ Запустить</button>
+                    </div>
+                </div>
+                <div class="aichi__tags">
+                    <span>Python</span><span>Eel</span><span>JS</span>
+                    <span>win32api</span><span>PowerShell</span><span>Particles.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="section" id="about">
+        <h2 class="section__title" data-aos="fade-up"><span class="accent">//</span> Кто я такой //</h2>
+
+        <div class="about">
+            <div class="about__text" data-aos="fade-right">
+                <h3>👨‍💻 Обо мне</h3>
+                <p>Меня зовут <strong>Константин</strong>, я Full-stack разработчик с опытом более 3 лет. За это время создал более 20 успешных веб-проектов — от небольших лендингов до крупных CRM-систем и E-commerce платформ.</p>
+                <p>Одинаково хорошо чувствую себя как на фронтенде (интерактивные интерфейсы, анимации, адаптив), так и на бэкенде (архитектура БД, API, авторизация, безопасность).</p>
+                <p>Также разрабатываю десктопные приложения на Python + Eel с интеграцией системных API Windows.</p>
+
+                <blockquote>
+                    "Full-stack разработка — это не просто знание двух сторон, это умение видеть картину целиком"
+                </blockquote>
+            </div>
+
+            <div class="about__stats" data-aos="fade-left">
+                <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">года опыта</span></div>
+                <div class="stat"><span class="stat__num" data-count="20">0</span><span class="stat__label">веб-проектов</span></div>
+                <div class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__label">Python-приложений</span></div>
+                <div class="stat"><span class="stat__num">50/50</span><span class="stat__label">Frontend/Backend</span></div>
+            </div>
+        </div>
+
+        <h3 class="tech-title" data-aos="fade-up">⚡ Технологии</h3>
+        <div class="tech" data-aos="fade-up">
+            <span>HTML5</span><span>CSS3</span><span>Tailwind</span><span>Bootstrap</span>
+            <span>JavaScript</span><span>jQuery</span><span>Three.js</span><span>GSAP</span>
+            <span>Astro</span><span>PHP</span><span>MySQL</span><span>REST API</span>
+            <span>JWT Auth</span><span>Python</span><span>Eel</span><span>Windows API</span><span>Git</span>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <p>© 2024 Константин Чумаков. Собрано с ⚡ и Three.js</p>
+        <a href="https://github.com/chumakovkonstantin" target="_blank" rel="noopener">GitHub →</a>
+    </footer>
+
+    <!-- Библиотеки -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- Скрипты -->
+    <script src="js/main.js"></script>
+</body>
+</html>
